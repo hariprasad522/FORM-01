@@ -4,9 +4,11 @@
 }
 body {
   background-color: #f5f0e8;
+  color: #22252B;
 }
 h1 {
   font-family: "Space Grotesk", sans-serif;
+  
 }
 .logo {
   color: black;
@@ -15,7 +17,7 @@ h1 {
 .slash {
   color: #fc5839;
 }
-.strip {
+.strip1 {
   display: flex;
   justify-content: space-between;
   background-color: #313fd1;
@@ -49,4 +51,46 @@ h1 {
 }
 .break {
   margin: 0 2%;
+}
+.hero-section{
+  display: flex;
+  padding: 5%;
+}
+.img-part{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: 	#D9D3C9;
+}
+img{
+  width: 40%;
+}
+.bottom{
+  display: flex;
+}
+.strip2{
+  background-color: 	#FC5839;
+  animation: scroll 20s infinite;
+}
+.strip-background{
+
+  background-color: #FC5839;
+  margin-top: 20px;
+}
+.long-way{
+  font-family: Georgia;
+}
+.hero-heading{
+  font-size: 100px;
+}
+
+/* animation */
+@keyframes scroll{
+  0%{
+    transform: translatex(50%);
+  }
+  100%{
+    transform: translatex(0);
+  }
 }
