@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #f5f0e8;
+}
+h1 {
+  font-family: "Space Grotesk", sans-serif;
+}
+.logo {
+  color: black;
+  text-decoration: none;
+}
+.slash {
+  color: #fc5839;
+}
+.strip {
+  display: flex;
+  justify-content: space-between;
+  background-color: #313fd1;
+  color: white;
+  padding: 1% 2%;
+  font-size: small;
+  font-family: "Space Grotesk";
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2% 2%;
+
+  font-family: "Space Grotesk";
+}
+.links {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.link {
+  list-style: none;
+}
+.cart {
+  border: 1px solid black;
+  padding: 10px;
+}
+.cart-quantity {
+  color: #fc5839;
+}
+.break {
+  margin: 0 2%;
+}
