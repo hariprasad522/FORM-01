@@ -4,11 +4,10 @@
 }
 body {
   background-color: #f5f0e8;
-  color: #22252B;
+  color: #22252b;
 }
 h1 {
   font-family: "Space Grotesk", sans-serif;
-  
 }
 .logo {
   color: black;
@@ -34,13 +33,18 @@ h1 {
 
   font-family: "Space Grotesk";
 }
-.links {
+.links1 {
   display: flex;
   justify-content: space-between;
   gap: 20px;
 }
-.link {
+.link1 {
   list-style: none;
+}
+.nav-anchor{
+
+  text-decoration: none;
+  color: 	#22252B;
 }
 .cart {
   border: 1px solid black;
@@ -52,45 +56,133 @@ h1 {
 .break {
   margin: 0 2%;
 }
-.hero-section{
+.hero-section {
   display: flex;
   padding: 5%;
 }
-.img-part{
+.img-part {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background-color: 	#D9D3C9;
+  background-color: #d9d3c9;
 }
-img{
+img {
   width: 40%;
 }
-.bottom{
+.bottom {
   display: flex;
+  margin: 50px 0;
 }
-.strip2{
-  background-color: 	#FC5839;
+.strip2 {
+  background-color: #fc5839;
   animation: scroll 20s infinite;
 }
-.strip-background{
-
-  background-color: #FC5839;
+.strip-background {
+  background-color: #fc5839;
   margin-top: 20px;
 }
-.long-way{
+.long-way {
   font-family: Georgia;
 }
-.hero-heading{
+.hero-para {
+  font-size: 1.5rem;
+  margin-bottom: 50px;
+}
+.explore-button {
+  background-color: #22252b;
+  color: white;
+  padding: 1.5rem;
+}
+.hero-heading {
   font-size: 100px;
 }
+.shop {
+  padding: 5%;
+}
+.line {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.shop-view {
+  text-decoration: underline;
+}
+.shop {
+  color: #22252b;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 300px 30px 20px;
+  gap: 10px;
+}
+.card {
+  width: full;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2%;
+}
+#card1 {
+  background-color: #d9def6;
+}
 
+#card2 {
+  background-color: #f2dbcf;
+}
+
+#card3 {
+  background-color: #dbe1d5;
+}
+
+#card4 {
+  background-color: #e6ddef;
+}
+.shoe-category {
+  display: flex;
+  justify-content: space-between;
+}
+.shoe-name-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.our-approach{
+  background-color: #313fd1;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  padding: 1%;
+}
+.approach-heading,.approach-para{
+  color: 	#817F78;
+}
+.approach-main-heading{
+  color: white;
+  font-size: 80px;
+}
+.highlight{
+  color: #F9A575;
+}
+.footer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2%;
+}
+.link2{
+  text-decoration: none;
+  color: 	#22252B;
+}
 /* animation */
-@keyframes scroll{
-  0%{
+@keyframes scroll {
+  0% {
     transform: translatex(50%);
   }
-  100%{
+  100% {
     transform: translatex(0);
   }
 }
