@@ -7,8 +7,13 @@ body {
   color: #22252b;
   font-family: "Space Grotesk", sans-serif;
 }
-
 .logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-name {
   color: black;
   text-decoration: none;
   font-size: 22px;
@@ -82,9 +87,21 @@ body {
   color: #817f78;
 }
 .item {
-  font-size: smaller;
+  
+  font-size: 8px;
+  letter-spacing: .13em;
   font-weight: lighter;
-  color: #817f78;
+  color: 	#22252B;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+}
+.dot{
+  background-color: #fc5839;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
 }
 .img-part {
   width: 80%;
@@ -99,12 +116,11 @@ body {
   position: relative;
 }
 img {
-  width: 80%;
+  width: 100%;
   height: 80%;
-  margin-left: 60px;
+  /* margin-left: 60px; */
 }
 .badge {
-  background-color: #fc5839;
   min-height: 70px;
   min-width: 70px;
   font-size: 10px;
@@ -114,8 +130,13 @@ img {
   justify-content: center;
   align-items: center;
   position: absolute;
-  bottom: 30px;
-  right: 60px;
+  bottom: 15px;
+  right: 80px;
+  transform: rotate(12deg);
+  font: 8px 'DM Mono', monospace;
+  transform: rotate(12deg);
+  border: 1px solid	#22252B;
+  
 }
 .img-p {
   font-size: 10px;
@@ -143,10 +164,10 @@ img {
   font-weight: 500;
 }
 .hero-para {
-  font-size: 1rem;
+  font-size: 14px;
   margin-bottom: 50px;
   margin-top: 0.5rem;
-  color: #817f78;
+  color: #65645e;
 }
 .explore-button {
   background-color: #22252b;
@@ -162,6 +183,7 @@ img {
 .hero-heading {
   font-size: 80px;
   margin-top: 1rem;
+  line-height: 0.84;
 }
 .bottom {
   display: flex;
@@ -337,5 +359,60 @@ html {
   }
   100% {
     transform: translatex(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 560px) {
+  /* strip */
+  .strip1 {
+    font-size: 8px;
+  }
+
+  /* navbar */
+  .nav-anchor {
+    font-size: 8px;
+  }
+  .cart {
+    font-size: 8px;
+  }
+  .bag {
+    font-size: 8px;
+  }
+  .cart-quantity {
+    font-size: 8px;
+  }
+  .logo-name {
+    font-size: 12px;
+    font-weight: 900;
+  }
+
+  /* hero section */
+  .hero-section {
+    display: flex;
+    flex-direction: column;
+    /* padding: 4%; */
+  }
+  .long-way{
+    text-wrap: nowrap;
+  }
+  /* img {
+    margin-left: 30px;
+  } */
+  .badge {
+     bottom: 15px;
+  right: 40px;
+    min-height: 50px;
+  min-width: 50px;
+  }
+  .bottom {
+    display: none;
+  }
+  .img-part {
+    margin-top: 3rem;
+    margin-left: 1rem;
+  }
+  .strip2 {
+    font-size: 8px;
   }
 }
