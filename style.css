@@ -201,7 +201,8 @@ img {
 
 .shop-items {
   font-weight: lighter;
-  font-size: smaller;
+  font-size: 10px;
+  color: #716f68;
 }
 #footing {
   font-weight: 500;
@@ -215,7 +216,7 @@ img {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-top: 5px;
+  margin-top: 0px;
   margin-bottom: 0px;
 }
 .shop-view {
@@ -433,7 +434,7 @@ html {
 
   /* shop section */
   .line{
-    height: 60px;
+    height: 50px;
   }
   .shop-heading {
     font-size: 1.5rem;
