@@ -296,19 +296,21 @@ img {
 }
 .approach-para {
   margin-top: 30px;
-
+font-size: 14px;
   max-width: 350px;
   line-height: 1.65;
+
 }
 .approach-heading {
   margin-bottom: 30px;
+  
+  font-size: 12px;
 }
 
 .approach-heading,
 .approach-para {
   color: #d9d3c9;
   font-weight: lighter;
-  font-size: 14px;
 }
 .approach-bottom {
   display: flex;
@@ -352,6 +354,7 @@ img {
 .made {
   color: #817f78;
   font-weight: light;
+  font: Georgia, serif;
 }
 .link2 {
   text-decoration: none;
@@ -360,7 +363,7 @@ img {
 }
 .copyright {
   font-size: 8px;
-  color: #817f78;
+  color: #77756d;
 }
 
 html {
@@ -403,10 +406,10 @@ html {
 
   /* hero section */
   .hero-section {
-    display: flex;
+    /* display: flex;
     flex-direction: column;
     align-items: stretch;
-    /* padding: 4%; */
+    padding: 4%; */
   }
   .hero-heading {
     font-size: 4rem;
@@ -428,7 +431,7 @@ html {
   }
   .img-part {
     margin-top: 3rem;
-    width: auto;
+    width: 100%;
   }
   .strip2 {
     font-size: 8px;
@@ -481,6 +484,40 @@ html {
     gap: 11px;
   }
 }
+@media (max-width: 560px){
+   .hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    /* padding: 4%; */
+  }
+  .hero-heading {
+    font-size: 4rem;
+  }
+  .explore-button {
+    font-size: 10px;
+  }
+  .hero-para {
+    line-height: 1.3;
+  }
+  .badge {
+    bottom: 15px;
+    right: 40px;
+    min-height: 50px;
+    min-width: 50px;
+  }
+  .bottom {
+    display: none;
+  }
+  .img-part {
+    margin-top: 3rem;
+    width: auto;
+    height: 22.5rem;
+  }
+  .strip2 {
+    font-size: 8px;
+  }
+}
 
 @media (max-width: 850px) {
   .copyright {
@@ -494,5 +531,8 @@ html {
   }
   .bottom{
     margin-top: 12rem;
+  }
+  .copyright{
+    font-size: 9px;
   }
 }
